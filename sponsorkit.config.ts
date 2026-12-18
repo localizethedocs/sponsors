@@ -31,37 +31,37 @@ export default defineConfig({
       preset: past,
     },
     {
-      title: 'Bakers',            /* 1, Range: 0~2 */
+      title: 'Bakers',            /* Range: 0~4 */
       preset: past,
     },
     {
-      title: 'Sponsors',          /* 5, Range: 3~9 */
-      monthlyDollars: 3,
+      title: 'Sponsors',          /* Range: 5~19 */
+      monthlyDollars: 5,
       preset: tierPresets.xs,
     },
     {
-      title: 'Bronze Sponsors',   /* 20, Range: 10~39 */
-      monthlyDollars: 10,
+      title: 'Bronze Sponsors',   /* Range: 20~99 */
+      monthlyDollars: 20,
       preset: tierPresets.small,
     },
     {
-      title: 'Silver Sponsors',   /* 80, Range: 40~159 */
-      monthlyDollars: 40,
+      title: 'Silver Sponsors',   /* Range: 100~499 */
+      monthlyDollars: 100,
       preset: tierPresets.base,
     },
     {
-      title: 'Gold Sponsors',     /* 320, Range: 160~639 */
-      monthlyDollars: 160,
+      title: 'Golden Sponsors',   /* Range: 500~1999 */
+      monthlyDollars: 500,
       preset: tierPresets.medium,
     },
     {
-      title: 'Platinum Sponsors', /* 1280, Range: 640~2559 */
-      monthlyDollars: 640,
+      title: 'Platinum Sponsors', /* Range: 2000~9999 */
+      monthlyDollars: 2000,
       preset: tierPresets.large,
     },
     {
-      title: 'Diamond Sponsors',  /* 5120, Range: 2560~ */
-      monthlyDollars: 2560,
+      title: 'Diamond Sponsors',  /* Range: 10000~ */
+      monthlyDollars: 10000,
       preset: tierPresets.xl,
     }
   ],
